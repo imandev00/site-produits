@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+         .header{
+       display: flex;
+       flex-wrap: wrap;
+       background-color: rgba(245, 245, 245, 0);
+       justify-content: space-around;
+        
+        }
+        .logo{
+            width: 8%;
+            height:50px ; 
+            margin-right: 490px;
+        }
+        .navigation{
+            display: flex;
+            background-color:rgba(244, 240, 240, 0) ;
+            flex-wrap: wrap;
+            width: 50%;
+            justify-content: space-around;
+            align-content: center;
+        }
+          a{
+            color: burlywood;
+            text-decoration: none;
+        }
+a:hover{
+    color: rgb(229, 174, 103);
+    background-color: rgb(113, 67, 8);
+}
+.para{
+    width: 100%;
+    text-align: center;
+}
+.form{
+    width: 100%;
+    text-align: center;
+    
+}
+ .footer{
+            background-color: burlywood;
+            height: 200px;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            align-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        } 
+        .foo{
+            width: 30%;
+        }
+        .BE{
+            color: black;
+            display: flex;
+             flex-wrap: wrap;
+        }
+        .BE:hover{
+            background-color: black;
+            color: wheat;
+            width: 0%;
+           
+        }
+    </style>
+</head>
+<body>
+     <div class="header">
+        <div class="logo"><img width="90%" height="100%" src="https://media.cdnws.com/_i/242459/553/2070/53/logo-organica-beauty.png" alt=""></div>
+        <div class="navigation">
+            <a href="FLEXsite web.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="categories.html">Categories</a>
+             <a href="">Contact Us</a>
+        </div>
+        <h1 style="text-align: center;">Nous contacter</h1>
+        <div class="para">
+            <p>Les données recueillies sont uniquement destinées à notre société aux fins d'un usage interne et ne seront jamais retransmises à des tiers non 
+            <br> autorisés. Conformément aux articles 38 à 40 de la Loi 78-17 modifiée, vous disposez d'un droit d'accès, de rectification, de suppression des données <br>
+             vous concernant. Pour exercer celui-ci, veuillez nous contacter à l'aide du formulaire ci-dessous.</p>
+        </div>    
+<div class="form">
+    <form action="">
+        <label for="" >Nom:</label><br>
+         <input style="width: 40%; height: 40px;" type="text" required pattern="^[A-Z]{3,}"><br>
+          <label for="" >Prènom:</label><br>
+         <input style="width:40%; height: 40px;" type="text" required pattern="^[A-Z]{3,}"><br>
+            
+        <label for="">Email:</label><br>
+         <input style="width: 40%; height: 40px;"
+                    required
+                    type="email"
+                    placeholder="exemple@gmail.com" ><br>
+        <label for="">Téléphone:</label><br>
+         <input style="width: 40%; height: 40px;"
+                     required
+                     type="tel"
+                     placeholder="+212 600000000" pattern="^\0[6-7]\d{8}$"><br><br>
+        <input type="submit" value="Envoyer" >             
+    </form>
+</div>
+ <div class="footer">
+      
+        
+        <div class="foo">
+        <p><i>USEFUL LINKS</i></p>
+        <a class="BE" href="FLEXsite web.html"><i>Home</i></a>
+        <a class="BE" href="about.html"><i>About</i></a>
+        <a class="BE" href="categories.html"><i>Categories</i></a>
+        <a class="BE" href="contact.html"><i>Contact</i></a>
+        </div>
+        <div class="foo">
+            <p><i>CONTACT SKIN</i></p>
+            <P><i class="fa-solid fa-location-dot"> </i>123,XTZ Rood,BSK 3 <br> France,IN</P>
+            <p><i class="fa-solid fa-phone"></i>+1.565.857.575</p>
+            <p><i class="fa-solid fa-envelope"></i>natural_skin@brand.com</p>
+        </div>
+        <div class="foo">
+        <p style="margin-right: 3%;padding-top: 15%;"><i>© 2026 Naturel & Organic Skin Care</i></p>
+        </div>
+    </div>
+</body>
+</html>
